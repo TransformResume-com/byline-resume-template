@@ -1,2 +1,26 @@
-# byline-resume-template
-A one-page A4 resume for journalists, editors and content strategists in Nigeria, Ghana and Kenya.
+# Byline Resume Template
+
+[Use this template on Transform Resume](https://www.transformresume.com/templates/byline-resume-template?ref=github)
+
+![Byline Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28b60-6c5e-7760-8295-17b02bae9786/1797657178346.webp)
+
+[Download the sample PDF](byline-resume-template.pdf)
+
+## About this template
+
+A one-page A4 resume for journalists, editors and content strategists in Nigeria, Ghana and Kenya. A large serif name and an italic standfirst open the page, and a list of selected bylines shows outlet, year and reach at a glance. Deep sapphire ink with one pale newsprint strip, no photo, and it reads well in applicant tracking systems and in black and white.
+
+## What is Transform Resume
+
+A free resume builder with templates and an AI assistant.
+- Click any line on the page and type. The layout stays put.
+- Your PDF looks exactly like the page you see.
+- Chat with the AI to change your resume for you.
+- Set colors, fonts and spacing until it looks like you.
+- Free to start, no card required.
+
+## How to make a resume with this template
+
+1. Open [Transform Resume](https://www.transformresume.com/?ref=github).
+2. Pick Byline Resume Template in the template gallery.
+3. Add your own details in the editor. Export the PDF.
