@@ -10,6 +10,14 @@
 
 A one-page A4 resume for journalists, editors and content strategists in Nigeria, Ghana and Kenya. A large serif name and an italic standfirst open the page, and a list of selected bylines shows outlet, year and reach at a glance. Deep sapphire ink with one pale newsprint strip, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for journalists, editors and content strategists in Nigeria, Ghana and Kenya.
+
+## Keywords
+
+Byline resume template, Byline resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
